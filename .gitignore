@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+*.token
+*.key
+secrets/
+*.log
+.DS_Store
+Thumbs.db
